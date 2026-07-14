@@ -73,7 +73,7 @@ cp .env.example .env   # then edit with your Trino settings
 ### Cloudera CDW example `.env`
 
 ```bash
-TRINO_HOST=default-trino-aws.dw-go01-demo-aws.ylcu-atmi.cloudera.site
+TRINO_HOST=coordinator-default-trino.example.cloudera.site
 TRINO_PORT=443
 TRINO_USER=your-username
 TRINO_PASSWORD=your-password
