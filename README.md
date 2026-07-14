@@ -1,6 +1,6 @@
 # Iceberg MCP Server (via Trino)
 
-Trino-only fork of [cloudera/iceberg-mcp-server](https://github.com/cloudera/iceberg-mcp-server), adapted from the [Impala fork](https://github.com/dipankarmazumdar/iceberg-mcp-server) with Iceberg **table health** tooling and Trino SQL dialect support.
+This is an Iceberg MCP Server using Trino as the compute engine, adapted from the [Impala fork](https://github.com/dipankarmazumdar/iceberg-mcp-server) with Iceberg **table health** tooling and Trino SQL dialect support.
 
 Model Context Protocol server for read-only access to Iceberg tables through **Cloudera Trino** (CDW Trino Virtual Warehouse): schema discovery, SQL queries, metadata-based health checks, time travel, and performance analysis.
 
