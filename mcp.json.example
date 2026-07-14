@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "iceberg-mcp-server-trino": {
+      "command": "/path/to/iceberg-mcp-server-trino/.venv/bin/python",
+      "args": [
+        "/path/to/iceberg-mcp-server-trino/src/iceberg_mcp_server_trino/server.py"
+      ],
+      "env": {
+        "TRINO_HOST": "coordinator-default-trino.example.com",
+        "TRINO_PORT": "443",
+        "TRINO_USER": "username",
+        "TRINO_PASSWORD": "password",
+        "TRINO_CATALOG": "iceberg",
+        "TRINO_SCHEMA": "default"
+      }
+    }
+  }
+}
